@@ -1,0 +1,8 @@
+/joystick_teleop_node:
+  ros__parameters:
+    max_vel: 6.0
+    yaw_vel: 10.0
+    deadzone_raw: 5000.0
+    turbo_linear_k: 1.0
+    turbo_yaw_k: 9.0
+ 

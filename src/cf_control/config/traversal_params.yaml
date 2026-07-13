@@ -1,0 +1,43 @@
+/square_generator_node:
+  ros__parameters:
+    side_length: 1
+    velocity: 0.5
+    hover_time: 1.0
+    roll: 30.0
+    pitch: 0.0
+    yaw: 0.0
+
+/landing_node:
+  ros__parameters:
+    land_velocity: 0.2
+    rtl_altitude: 0.6
+
+/circle_generator_node:
+  ros__parameters:
+    radius: 0.4
+    sweep_duration: 5.0
+    velocity: 10.0
+    hover_time: 1.0
+    roll: 0.0
+    pitch: 90.0
+    yaw: 0.0
+
+/figure8_generator_node:
+  ros__parameters:
+    scale_a: 0.8
+    sweep_duration: 2.0
+    velocity: 1.2
+    hover_time: 1.0
+    roll: 30.0
+    pitch: 0.0
+    yaw: 0.0
+
+/follower_node:
+  ros__parameters:
+    target_name: "rb_1"
+    offset_x: -0.5
+    offset_y: 0.0
+    offset_z: 0.0
+    max_velocity: 0.6
+    target_timeout: 0.5
+    arrival_threshold: 0.05

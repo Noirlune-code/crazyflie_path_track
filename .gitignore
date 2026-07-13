@@ -1,0 +1,18 @@
+# Ignore everything in this directory
+/*
+
+# Except the src directory
+!src/
+
+# Ignore Python pycache in src
+src/**/__pycache__/
+src/**/*.py[cod]
+src/**/*$py.class
+
+# Ignore IDE files in src
+src/**/.vscode/
+src/**/.idea/
+
+# Do NOT ignore the .gitignore and README.md files
+!.gitignore
+!README.md

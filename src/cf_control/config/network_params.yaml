@@ -1,0 +1,13 @@
+/mocap_receiver_node:
+  ros__parameters:
+    motive_server_ip: "10.61.61.108"
+    local_client_ip: "10.61.42.223"
+
+/drone_driver_node:
+  ros__parameters:
+    radio_uri: "radio://0/80/2M/E7E7E7E7E7"
+
+/rigidbody_publisher_node:
+  ros__parameters:
+    motive_server_ip: "10.201.197.23"
+    local_client_ip: "10.201.197.171"
